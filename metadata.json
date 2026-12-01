@@ -1,0 +1,6 @@
+{
+  "name": "Apex Lane",
+  "description": "An HTML5 canvas highway dodging game with time-based scoring and milestone speed progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
